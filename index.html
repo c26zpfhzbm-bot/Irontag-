@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Holland LS190B High-Flow Skid Steer — Private Sale · Tulsa, OK</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap');
+
+  :root {
+    --dirt: #1B2A1B;
+    --iron: #1A1A1A;
+    --yellow: #F5B800;
+    --green: #3A7D2C;
+    --steel: #4A4A4A;
+    --dust: #C4D4B8;
+    --light: #F2EDE6;
+    --white: #FFFFFF;
+    --orange: #D95F00;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--iron);
+    color: var(--white);
+    min-height: 100vh;
+  }
+
+  .demo-banner {
+    background: var(--green);
+    text-align: center;
+    padding: 10px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: white;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--dirt);
+    border-bottom: 4px solid var(--yellow);
+  }
+
+  .hero-inner {
+    display: flex;
+    align-items: stretch;
+    min-height: 200px;
+  }
+
+  .hero-badge {
+    background: var(--yellow);
+    color: var(--dirt);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 28px;
+    min-width: 140px;
+    flex-shrink: 0;
+  }
+
+  .hero-badge .tag-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  .hero-badge .asking {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1;
+    margin-top: 4px;
+  }
+
+  .hero-badge .was-price {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: line-through;
+    opacity: 0.6;
+    margin-top: 4px;
+  }
+
+  .hero-badge .location {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .hero-content {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+  }
+
+  .hero-eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--dust);
+    margin-bottom: 8px;
+  }
+
+  .hero-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--white);
+    text-transform: uppercase;
+  }
+
+  .hero-title span { color: var(--yellow); }
+
+  .hero-sub {
+    font-size: 14px;
+    color: var(--dust);
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  .hero-pills {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+  }
+
+  .pill {
+    background: rgba(245,184,0,0.15);
+    border: 1px solid var(--yellow);
+    color: var(--yellow);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 2px;
+  }
+
+  .pill.green {
+    background: rgba(58,125,44,0.2);
+    border-color: #5db847;
+    color: #5db847;
+  }
+
+  /* CONTAINER */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-bottom: 32px;
+    border: 1px solid #333;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  .stat {
+    background: #242424;
+    padding: 18px 14px;
+    text-align: center;
+    border-right: 1px solid #333;
+  }
+
+  .stat:last-child { border-right: none; }
+
+  .stat-val {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--yellow);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+
+  /* SECTION HEADERS */
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    margin-top: 32px;
+  }
+
+  .section-head h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--white);
+    white-space: nowrap;
+  }
+
+  .section-line {
+    flex: 1;
+    height: 1px;
+    background: #333;
+  }
+
+  /* SPECS GRID */
+  .specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+  }
+
+  .spec-row {
+    background: #242424;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 3px solid transparent;
+    transition: border-color 0.15s;
+  }
+
+  .spec-row:hover { border-left-color: var(--yellow); }
+
+  .spec-key {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+  }
+
+  .spec-val {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    text-align: right;
+  }
+
+  /* FEATURES */
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .feature-item {
+    background: #242424;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 2px;
+  }
+
+  .feature-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--yellow);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .feature-item span {
+    font-size: 14px;
+    color: var(--light);
+    font-weight: 500;
+  }
+
+  /* MARKET VALUE */
+  .value-box {
+    background: linear-gradient(135deg, #111e0f, #1B2A1B);
+    border: 1px solid var(--yellow);
+    border-radius: 4px;
+    padding: 24px;
+  }
+
+  .value-box h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dust);
+    margin-bottom: 16px;
+  }
+
+  .value-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+
+  .value-row:last-child { border-bottom: none; }
+  .value-label { font-size: 13px; color: #aaa; }
+
+  .value-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--yellow);
+  }
+
+  .value-num.highlight { color: #5de87a; font-size: 24px; }
+  .value-num.asking-color { color: #F5B800; font-size: 22px; }
+
+  /* CONTACT BOX */
+  .contact-box {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 20px 24px;
+  }
+
+  .contact-detail {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #2a2a2a;
+    font-size: 14px;
+  }
+
+  .contact-detail:last-child { border-bottom: none; }
+  .contact-detail .clabel { color: #888; }
+  .contact-detail .cval { color: var(--white); font-weight: 600; }
+  .contact-detail .cval.hot { color: var(--yellow); }
+
+  /* BUTTONS */
+  .btn-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .btn {
+    display: block;
+    background: var(--yellow);
+    color: var(--dirt);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 14px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+
+  .btn:hover { background: #ffc820; }
+
+  .btn.secondary {
+    background: transparent;
+    border: 2px solid var(--yellow);
+    color: var(--yellow);
+  }
+
+  .btn.secondary:hover {
+    background: rgba(245,184,0,0.1);
+  }
+
+  /* QR */
+  .qr-section {
+    background: var(--white);
+    border-radius: 4px;
+    padding: 28px;
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .qr-section h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--steel);
+    margin-bottom: 16px;
+  }
+
+  #qrcode {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  #qrcode canvas, #qrcode img {
+    border: 6px solid white;
+    display: block;
+  }
+
+  .qr-note {
+    font-size: 12px;
+    color: var(--steel);
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  /* POWERED BY */
+  .powered-by {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid #2a2a2a;
+  }
+
+  .powered-by p {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #555;
+  }
+
+  .powered-by .brand {
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--yellow);
+    margin-top: 4px;
+    letter-spacing: 3px;
+  }
+
+  .powered-by .tagline {
+    font-size: 11px;
+    color: #444;
+    margin-top: 4px;
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 600px) {
+    .stats-bar { grid-template-columns: repeat(2, 1fr); }
+    .specs-grid { grid-template-columns: 1fr; }
+    .features-grid { grid-template-columns: 1fr; }
+    .btn-row { grid-template-columns: 1fr; }
+    .hero-title { font-size: 26px; }
+    .hero-inner { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">⚡ IronTag Demo — Equipment Info At Your Fingertips</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <div class="tag-label">Asking</div>
+      <div class="asking">$16,500</div>
+      <div class="was-price">$78,900</div>
+      <div class="location">Tulsa, OK · 3 mi</div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Private Sale · Tulsa, Oklahoma</div>
+      <div class="hero-title">New Holland <span>LS190B</span></div>
+      <div class="hero-sub">High-Flow Skid Steer · Enclosed Cab · Diesel</div>
+      <div class="hero-pills">
+        <span class="pill">1,397 Hours</span>
+        <span class="pill">80 HP</span>
+        <span class="pill">High Flow</span>
+        <span class="pill green">Private Sale</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-val">1,397</div>
+      <div class="stat-label">Hours</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">80HP</div>
+      <div class="stat-label">Engine</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">2,800</div>
+      <div class="stat-label">lbs Lift Cap</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">37</div>
+      <div class="stat-label">GPM Hi-Flow</div>
+    </div>
+  </div>
+
+  <!-- SPECS -->
+  <div class="section-head">
+    <h2>Machine Specs</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="specs-grid">
+    <div class="spec-row"><span class="spec-key">Make</span><span class="spec-val">New Holland</span></div>
+    <div class="spec-row"><span class="spec-key">Model</span><span class="spec-val">LS190B</span></div>
+    <div class="spec-row"><span class="spec-key">Type</span><span class="spec-val">Skid Steer Loader</span></div>
+    <div class="spec-row"><span class="spec-key">Hours</span><span class="spec-val">1,397</span></div>
+    <div class="spec-row"><span class="spec-key">Engine</span><span class="spec-val">CNH 445T/M2 Diesel</span></div>
+    <div class="spec-row"><span class="spec-key">Displacement</span><span class="spec-val">274 cu in (4.5L)</span></div>
+    <div class="spec-row"><span class="spec-key">Cylinders</span><span class="spec-val">4-Cylinder Turbo</span></div>
+    <div class="spec-row"><span class="spec-key">Engine HP</span><span class="spec-val">80 HP</span></div>
+    <div class="spec-row"><span class="spec-key">Operating Weight</span><span class="spec-val">7,860 lbs</span></div>
+    <div class="spec-row"><span class="spec-key">Lift Capacity (50%)</span><span class="spec-val">2,800 lbs</span></div>
+    <div class="spec-row"><span class="spec-key">Lift Capacity (35%)</span><span class="spec-val">1,960 lbs</span></div>
+    <div class="spec-row"><span class="spec-key">Hydraulic Pressure</span><span class="spec-val">3,000 PSI</span></div>
+    <div class="spec-row"><span class="spec-key">Std Flow</span><span class="spec-val">21 GPM</span></div>
+    <div class="spec-row"><span class="spec-key">High Flow</span><span class="spec-val">37 GPM</span></div>
+    <div class="spec-row"><span class="spec-key">Max Travel Speed</span><span class="spec-val">11.4 MPH</span></div>
+    <div class="spec-row"><span class="spec-key">Transmission</span><span class="spec-val">2-Speed Hydrostatic</span></div>
+    <div class="spec-row"><span class="spec-key">Fuel Capacity</span><span class="spec-val">21.6 Gallons</span></div>
+    <div class="spec-row"><span class="spec-key">Tires</span><span class="spec-val">12x16.5</span></div>
+    <div class="spec-row"><span class="spec-key">Length w/ Bucket</span><span class="spec-val">12 ft</span></div>
+    <div class="spec-row"><span class="spec-key">Width Over Tires</span><span class="spec-val">76.4 in</span></div>
+    <div class="spec-row"><span class="spec-key">Cab Height</span><span class="spec-val">6 ft 6 in</span></div>
+    <div class="spec-row"><span class="spec-key">Ground Clearance</span><span class="spec-val">10.2 in</span></div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section-head">
+    <h2>Included Features</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-item"><div class="feature-dot"></div><span>High-Flow Hydraulics (37 GPM)</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>Enclosed Cab</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>2-Speed Hydrostatic Drive</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>Hand & Foot Controls</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>Auxiliary Hydraulic Outlets</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>Turbocharged Diesel Engine</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>Radial Lift Configuration</span></div>
+    <div class="feature-item"><div class="feature-dot"></div><span>12V Electrical System</span></div>
+  </div>
+
+  <!-- MARKET VALUE -->
+  <div class="section-head">
+    <h2>Market Value</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="value-box">
+    <h3>Comparable Sales — New Holland LS190B</h3>
+    <div class="value-row">
+      <span class="value-label">Market range (MachineryTrader)</span>
+      <span class="value-num">$16,500–$22,500</span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Market range (TractorHouse)</span>
+      <span class="value-num">$17,500–$21,900</span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Original asking price</span>
+      <span class="value-num">$78,900</span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Current asking price</span>
+      <span class="value-num asking-color">$16,500</span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Estimated fair value at 1,397 hrs</span>
+      <span class="value-num highlight">~$17,000–$19,000</span>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section-head">
+    <h2>Contact Seller</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="contact-box">
+    <div class="contact-detail">
+      <span class="clabel">Listing</span>
+      <span class="cval">Facebook Marketplace</span>
+    </div>
+    <div class="contact-detail">
+      <span class="clabel">Location</span>
+      <span class="cval">Tulsa, OK · ~3 miles</span>
+    </div>
+    <div class="contact-detail">
+      <span class="clabel">Asking Price</span>
+      <span class="cval hot">$16,500</span>
+    </div>
+    <div class="contact-detail">
+      <span class="clabel">Machine Location</span>
+      <span class="cval">Available for inspection · Broken Arrow area</span>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <a href="https://www.facebook.com/marketplace" target="_blank" class="btn">→ Message Seller</a>
+    <a href="tel:" class="btn secondary">📞 Call Seller</a>
+  </div>
+
+  <!-- QR CODE -->
+  <div class="section-head" style="margin-top:40px;">
+    <h2>Scan to Share</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="qr-section">
+    <h3>Share This Listing Instantly</h3>
+    <div id="qrcode"></div>
+    <div class="qr-note">Scan with any smartphone camera — no app needed</div>
+  </div>
+
+  <!-- POWERED BY -->
+  <div class="powered-by">
+    <p>This listing powered by</p>
+    <div class="brand">IRONTAG</div>
+    <div class="tagline">Equipment Info. Right On The Machine.</div>
+  </div>
+
+</div>
+
+<script>
+  new QRCode(document.getElementById("qrcode"), {
+    text: window.location.href,
+    width: 200,
+    height: 200,
+    colorDark: "#1A1A1A",
+    colorLight: "#FFFFFF",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+</script>
+
+</body>
+</html>
